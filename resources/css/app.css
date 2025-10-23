@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+
+html, body {
+    font-family: 'Roboto', sans-serif !important;
+}
+
+.ant-card-body {
+    padding: 0px !important;
+}
+
+.ant-table-thead > tr > th {
+    font-weight: 700 !important;
+}
+
+b, strong {
+    font-weight: 600 !important;
+}
+
+.app-btn-primary {
+    background: var(--button-add-color);
+    border-color: var(--button-add-color);
+    color: #fff !important;
+}
+
+.app-btn-secondary {
+    background: var(--button-upload-color);
+    border-color: var(--button-upload-color);
+    color: #fff !important;
+}
+
+.app-btn-info {
+    background: var(--button-download-color);
+    border-color: var(--button-download-color);
+    color: #fff !important;
+}
+

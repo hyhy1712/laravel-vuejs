@@ -1,0 +1,881 @@
+{
+    "message": {
+        "warning": {
+            "forbidden": "Bạn không có quyền truy cập",
+            "not_found_http": "Trang bạn tìm kiếm không tồn tại",
+            "not_found_model": "Bản ghi bạn tìm kiếm hiện không tồn tại"
+        }
+    },
+    "sidebar": {
+        "dashboard": "Tổng quan",
+        "admin": "Quản lý hệ thống",
+        "user": "Người dùng",
+        "role": "Vai trò",
+        "orders": "Đơn hàng",
+        "delivery-note": "Phiếu giao hàng",
+        "master-data": "Dữ liệu chính",
+        "group": "Phòng ban",
+        "ai": "AI",
+        "ai_analysis": "Phân tích dữ liệu"
+    },
+    "dashboard": {
+        "intro": "Dashboard Edupia CRM"
+    },
+    "footer": {
+        "intro": "© 2023 Educa Corporation. All rights reserved"
+    },
+    "logout": "Đăng xuất",
+    "common": {
+        "buttons": {
+            "add": "Thêm mới",
+            "edit": "Cập nhật",
+            "authorize": "Phân quyền",
+            "import": "Tải lên",
+            "export": "Tải xuống",
+            "advanced": "Nâng cao",
+            "search": "Tìm kiếm",
+            "reset_search": "Bỏ bộ lọc",
+            "save": "Lưu",
+            "cancel": "Hủy",
+            "refresh": "Tải lại",
+            "action": "Thao tác"
+        },
+        "placeholder": {
+            "quick_search": "Nhập thông tin tìm kiếm..."
+        },
+        "columns": {
+            "action": "Hành động"
+        }
+    },
+    "modals": {
+        "common": {
+            "title": "Xác nhận",
+            "description": "Bạn có chắc chắn muốn thực hiện thao tác này ?",
+            "messages": {
+                "success": "Thao tác thành công",
+                "error": "Có lỗi xảy ra, vui lòng thử lại"
+            }
+        },
+        "export": {
+            "content": "Đường dẫn tải file sẽ được hiển thị bên góc phải màn hình sau khi xuất file thành công. <br> Bạn có thể sử dụng các tính năng khác trong khi đang đợi xuất dữ liệu",
+            "title": "Xuất dữ liệu",
+            "confirm": "Bạn có chắc chắn muốn xuất dữ liệu theo điều kiện đang lọc ?",
+            "fields": {
+                "file_extension": "Loại file",
+                "file_name": "Tên file",
+                "file_path": "Đường dẫn file"
+            },
+            "messages": {
+                "export_error": "Có lỗi xảy ra trong quá trình xuất file, vui lòng thử lại",
+                "export_success": "Xuất file thành công, vui lòng đợi"
+            }
+        },
+        "import": {
+            "content": "Sẽ có thông báo được hiển thị bên góc phải màn hình sau khi nhập dữ liệu thành công. <br> Bạn có thể sử dụng các tính năng khác trong khi đang đợi nhập dữ liệu",
+            "title": "Nhập dữ liệu",
+            "confirm": "Bạn có chắc chắn muốn nhập dữ liệu không ?",
+            "fields": {
+                "file_name": "Tên file",
+                "file_path": "Đường dẫn file"
+            },
+            "messages": {
+                "import_error": "Có lỗi xảy ra trong quá trình nhập file, vui lòng thử lại",
+                "import_success": "Nhập file thành công, vui lòng đợi",
+                "imported": "Đã nhập file thành công",
+                "file_required": "Vui lòng chọn file cần nhập"
+            }
+        }
+    },
+    "login": {
+        "title": "Đăng nhập",
+        "intro": "Chào mừng bạn đến với hệ thống vận hành của Educa. <br> Vui lòng đăng nhập để tiếp tục công việc!",
+        "buttons": {
+            "login": "Đăng nhập"
+        },
+        "input_text": {
+            "account": "Tài khoản",
+            "password": "Mật khẩu"
+        },
+        "messages": {
+            "account_required": "Vui lòng nhập account!",
+            "password_required": "Vui lòng nhập mật khẩu!",
+            "login_fail": "Tài khoản hoặc mật khẩu không hợp lệ!"
+        }
+    },
+    "role": {
+        "title": "Vai trò",
+        "title_create": "Thêm mới vai trò",
+        "title_edit": "Cập nhật vai trò",
+        "columns": {
+            "name": "Mã vai trò",
+            "display_name": "Tên vai trò",
+            "description": "Mô tả",
+            "created_at": "Ngày tạo",
+            "updated_at": "Ngày cập nhật",
+            "is_active": "Kích hoạt",
+            "permission": "Chức năng/quyền"
+        },
+        "column_values": {
+            "is_active": {
+                "true": "Kích hoạt",
+                "false": "Không kích hoạt"
+            }
+        },
+        "action_on_row": {
+            "activate": "Kích hoạt",
+            "deactivate": "Hủy kích hoạt"
+        },
+        "messages": {
+            "create_success": "Tạo mới vai trò thành công",
+            "create_fail": "Tạo mới vai trò thất bại",
+            "update_success": "Cập nhật vai trò thành công",
+            "update_fail": "Cập nhật vai trò thất bại",
+            "active_success": "Active vai trò thành công",
+            "active_fail": "Active vai trò thất bại",
+            "deactivate_success": "Deactivate role thành công",
+            "deactivate_fail": "Deactivate vai trò thất bại"
+        }
+    },
+    "user": {
+        "title": "Người dùng",
+        "title_create": "Thêm mới người dùng",
+        "title_edit": "Cập nhật người dùng",
+        "columns": {
+            "name": "Tên",
+            "username": "Username",
+            "password": "Mật khẩu",
+            "password_confirmation": "Nhập lại mật khẩu",
+            "created_at": "Ngày tạo",
+            "updated_at": "Ngày cập nhật",
+            "department": "Phòng ban",
+            "gtc_extension": "Đầu số",
+            "call_center": "Tổng đài",
+            "email": "Email",
+            "role": "Quyền",
+            "status": "Trạng thái"
+        },
+        "column_values": {},
+        "other_actions": {},
+        "messages": {
+            "create_success": "Tạo mới người dùng thành công",
+            "create_fail": "Tạo mới người dùng thất bại",
+            "update_success": "Cập nhật người dùng thành công",
+            "update_fail": "Cập nhật người dùng thất bại"
+        }
+    },
+    "order": {
+        "title": "Quản lý đơn hàng",
+        "full_name": "Họ tên",
+        "customer_name": "Tên khách hàng",
+        "child_name": "Họ và tên con",
+        "phone": "Số điện thoại",
+        "receiver_phone": "Số điện thoại nhận hàng",
+        "total_amount": "Tổng tiền",
+        "total_payment": "Tổng thanh toán",
+        "order_creation_date": "Ngày lên đơn",
+        "Waybill": "Vận đơn",
+        "print_status": "Trạng thái in",
+        "delivery_status": "Trạng thái giao hàng",
+        "accountant": "Kế toán",
+        "title_create": "Tạo mới đơn hàng",
+        "title_edit": "Chỉnh sửa đơn hàng",
+        "serial_number": "Serial Number",
+        "delivery_form": "Hình thức vận chuyển",
+        "payment_method": "PT thanh toán",
+        "single_type": "Loại đơn",
+        "order_code": "Mã đơn hàng",
+        "reference_code": "Mã TC",
+        "customer_information": "Thông tin khách hàng",
+        "other_information": "Thông tin khác",
+        "package_information": "Thông tin sản phẩm",
+        "package": "Gói sản phẩm",
+        "main_package": "Gói sản phẩm (Đơn hàng chính)",
+        "gift": "Hàng tặng kèm",
+        "gift_2": "Hàng tặng kèm 2",
+        "gift_3": "Hàng tặng kèm 3",
+        "price": "Giá tiền",
+        "price_discount": "Giảm giá (Trừ thẳng giá tiền)",
+        "money_received": "Tiền nhận về",
+        "total_payment_amount": "Tổng tiền thanh toán (vnđ)",
+        "single_information": "Thông tin đơn hàng",
+        "status": "Trạng thái",
+        "processing_status": "Trạng thái xử lý",
+        "order_status": "Trạng thái",
+        "category": "Loại sản phẩm",
+        "product": "Sản phẩm",
+        "campaign": "Chiến dịch",
+        "payment_status": "Trạng thái thanh toán",
+        "note": "Ghi chú",
+        "bill_of_lading": "Vận đơn",
+        "sale": "Sale",
+        "order_date": "Ngày đặt hàng",
+        "created_at": "Ngày tạo",
+        "assigned": "Người phụ trách",
+        "group": "Phòng",
+        "telesale": "Telesale",
+        "delivery_note": "Chuyển phát",
+        "accounting_note": "Ghi chú của kế toán",
+        "create_by": "Người tạo",
+        "ship_code": "Mã vận đơn",
+        "shipping_method": "PT vận chuyển",
+        "shipping_unit": "Chọn đơn vị vận chuyển",
+        "address": "Địa chỉ",
+        "province": "Tỉnh/Thành phố",
+        "district": "Quận/Huyện",
+        "region": "Vùng miền",
+        "room": "Phòng",
+        "bu": "BU",
+        "money_received_status": {
+            "label": "Trạng thái tiền về",
+            "received": "Tiền đã về",
+            "pending": "Tiền chưa về"
+        },
+        "return_status": {
+            "label": "Tình trạng đơn hoàn nhận",
+            "received": "Đã nhận về",
+            "pending": "Chưa nhận về"
+        },
+        "regions": {
+            "north": "Miền bắc",
+            "central_region": "Miền trung",
+            "southern_region": "Miền nam"
+        },
+        "button": {
+            "upload": "Tải lên",
+            "operation": "Thao tác",
+            "all": "Tất cả"
+        },
+        "payment_status_type": {
+            "unpaid": "Chưa thanh toán",
+            "paid": "Đã thanh toán",
+            "are_being_paid": "Đang thanh toán"
+        },
+        "fot": {
+            "delivery_unit": "Đơn vị chuyển phát",
+            "ship_now": "Ship luôn",
+            "switch_to_province": "Tỉnh chuyển",
+            "soft_Code_Conversion": "Chuyển Mã mềm",
+            "school": "Nhà trường"
+        },
+        "payment_methods": {
+            "direct_payment": "Thanh toán trực tiếp",
+            "transfer_payment": "Thanh toán chuyển khoản",
+            "pay_in_installments": "Thanh toán trả góp"
+        },
+        "type": {
+            "new": "Bán mới",
+            "extend": "Gia hạn",
+            "upsale": "Upsale",
+            "cross_sale": "Cross sale"
+        },
+        "status_list": {
+            "not_yet_shipped": "Chưa chuyển đơn",
+            "close_application": "Đóng đơn",
+            "delivered_successfully": "Giao thành công",
+            "delivering": "Đang giao",
+            "completed": "Đã hoàn",
+            "return": "Giao lại",
+            "cancel": "Hủy ",
+            "retribution": "Báo hoàn",
+            "overdue_for_processing": "Quá hạn xử lý",
+            "waiting_for_sales_to_process": "Chờ sales xử lý",
+            "dhl_delivery": "Giao hàng DHL",
+            "reception": "Tiếp nhận",
+            "sale_canceled": "Sale báo huỷ"
+        },
+        "shipping_carrier": {
+            "other": "Khác",
+            "viettel_post": "Viettel Post",
+            "ems": "EMS",
+            "dhl": "DHL",
+            "super_ship": "Super Ship",
+            "best_express": "Best Express"
+        },
+        "messages": {
+            "create_success": "Tạo đơn hàng thành công",
+            "create_error": "Tạo đơn hàng  thất bại ",
+            "update_success": "Cập nhật đơn hàng thành công",
+            "update_fail": "Cập nhật đơn hàng thất bại",
+            "create_delivery_notes_success": "Đơn hàng thành công",
+            "create_delivery_notes_fail": "Đơn hàng thất bại"
+        },
+        "actions": {
+            "close": {
+                "title": "Đóng đơn",
+                "description": "Bạn có chắc chắn muốn đóng đơn hàng đã chọn?",
+                "messages": {
+                    "success": "Đóng đơn hàng thành công",
+                    "error": "Đóng đơn hàng thất bại"
+                }
+            },
+            "showMultiplePdf": {
+                "title": "Show PDF",
+                "description": "Hiển thị PDF cho nhiều đơn hàng đã chọn",
+                "messages": {
+                    "success": "Đã hiển thị PDF thành công",
+                    "error": "Hiển thị PDF thất bại"
+                }
+            },
+            "shipping_unit": {
+                "title": "Chọn ĐV vận chuyển",
+                "description": "Chọn đơn vị vận chuyển",
+                "fields": {
+                    "shipping_unit": "Đơn vị vận chuyển"
+                },
+                "messages": {
+                    "success": "Chọn đơn vị vận chuyển thành công",
+                    "error": "Chọn đơn vị vận chuyển thất bại"
+                }
+            }
+        },
+        "pdf": {
+            "customer": "KH",
+            "phone": "SĐT",
+            "address_receive": "Địa chỉ nhận",
+            "package": "Gói học",
+            "total_payment": "Tổng thanh toán",
+            "gift": "Tặng kèm",
+            "ship_code": "Mã vận đơn",
+            "activation_code": "MÃ KÍCH HOẠT",
+            "scratch_instruction": "Cào nhẹ lớp phủ trên đây để lấy mã",
+            "serial": "Seri",
+            "product": "Sản phẩm",
+            "no": "No",
+            "no_data": "Không thể hiển thị đơn hàng"
+        }
+    },
+    "delivery_note": {
+        "title": "Phiếu giao hàng",
+        "title_edit": "Cập nhật phiếu giao hàng",
+        "full_name": "Họ tên",
+        "phone": "Số điện thoại",
+        "columns": {
+            "name": "Người nhận",
+            "phone": "Số điện thoại người nhận",
+            "order_date": "Ngày giao hàng",
+            "province": "Tỉnh",
+            "district": "Quận/ huyện",
+            "province_id": "Tỉnh",
+            "district_id": "Quận/ huyện",
+            "address": "Địa chỉ",
+            "delivery_order_code": "Mã vận chuyển",
+            "reference_code": "Mã đơn hàng",
+            "user_care": "Người phụ trách",
+            "status": "Trạng thái",
+            "payment_method": "Phương thức thanh toán",
+            "shipping_carrier": "Đơn vị vận chuyển",
+            "product_list": "Danh sách sản phẩm",
+            "note": "Ghi chú",
+            "customer_info": "Thông tin khách hàng",
+            "delivery_note_info": "Thông tin phiếu giao hàng",
+            "date": "Ngày tháng",
+            "created_at": "Ngày tạo",
+            "user_care_id": "Người phụ trách",
+            "created_by": "Người tạo",
+            "updated_at": "Ngày cập nhật",
+            "updated_by": "Người cập nhật",
+            "product_name": "Tên sản phẩm",
+            "quantity": "Số lượng",
+            "discount": "Giảm giá",
+            "total": "Tổng tiền"
+        },
+        "column_values": {
+            "is_active": {
+                "true": "Kích hoạt",
+                "false": "Không kích hoạt"
+            }
+        },
+        "other_actions": {
+            "activate": "Kích hoạt",
+            "deactivate": "Hủy kích hoạt",
+            "create_delivery_note": "Phiếu giao hàng"
+        },
+        "messages": {
+            "create_success": "Tạo phiếu giao hàng thành công",
+            "create_error": "Tạo phiếu giao hàng  thất bại ",
+            "update_success": "Cập nhật phiếu giao hàng thành công",
+            "update_fail": "Cập nhật phiếu giao hàng thất bại",
+            "create_delivery_notes_success": "Phiếu giao hàng thành công",
+            "create_delivery_notes_fail": "Phiếu giao hàng thất bại"
+        },
+        "modal": {
+            "active": {
+                "title": "Active role",
+                "content": "Bạn có chắc chắn muốn active role?"
+            },
+            "deactivate": {
+                "title": "Deactivate role",
+                "content": "Bạn có chắc chắn muốn deactivate role?"
+            },
+            "create_delivery_note": {
+                "title": "Tạo phiếu giao hàng",
+                "content": "Bạn có chắc chắn muốn tạo phiếu giao hàng?"
+            }
+        },
+        "validator": {
+            "district": {
+                "required": "Vui lòng chọn quận/ huyện"
+            },
+            "province": {
+                "required": "Vui lòng chọn tỉnh thành"
+            }
+        },
+        "status": {
+            "new": "Mới",
+            "processing": "Đang xử lý",
+            "old": "Cũ"
+        }
+    },
+    "master_data": {
+        "title": "Dữ liệu chính"
+    },
+    "province": {
+        "title": "Tỉnh/Thành phố",
+        "title_create": "Thêm mới tỉnh/thành phố",
+        "title_edit": "Cập nhật tỉnh/thành phố",
+        "columns": {
+            "name": "Tên",
+            "code": "Mã",
+            "status": "Trạng thái",
+            "created_at": "Ngày tạo",
+            "updated_at": "Ngày cập nhật"
+        },
+        "column_values": {
+            "is_active": {
+                "true": "Kích hoạt",
+                "false": "Không kích hoạt"
+            }
+        },
+        "other_actions": {
+            "activate": "Kích hoạt",
+            "deactivate": "Hủy kích hoạt"
+        },
+        "messages": {
+            "create_success": "Tạo mới tỉnh/thành phố thành công",
+            "create_fail": "Tạo mới tỉnh/thành phố thất bại",
+            "update_success": "Cập nhật tỉnh/thành phố thành công",
+            "update_fail": "Cập nhật tỉnh/thành phố thất bại",
+            "active_success": "Active tỉnh/thành phố thành công",
+            "active_fail": "Active tỉnh/thành phố thất bại",
+            "deactivate_success": "Deactivate tỉnh/thành phố thành công",
+            "deactivate_fail": "Deactivate tỉnh/thành phố thất bại"
+        },
+        "modal": {
+            "active": {
+                "title": "Kích hoạt tỉnh/thành phố",
+                "content": "Bạn có chắc chắn muốn kích hoạt tỉnh/thành phố?"
+            },
+            "deactivate": {
+                "title": "Ngưng kích hoạt tỉnh/thành phố ",
+                "content": "Bạn có chắc chắn muốn ngưng kích hoạt tỉnh/thành phố ?"
+            }
+        }
+    },
+    "district": {
+        "title": "Quận/Huyện",
+        "title_create": "Thêm mới quận/huyện",
+        "title_edit": "Cập nhật quận/huyện",
+        "columns": {
+            "name": "Tên",
+            "code": "Mã",
+            "province": "Tỉnh/Thành phố",
+            "status": "Trạng thái",
+            "created_at": "Ngày tạo",
+            "updated_at": "Ngày cập nhật"
+        },
+        "column_values": {
+            "is_active": {
+                "true": "Kích hoạt",
+                "false": "Không kích hoạt"
+            }
+        },
+        "other_actions": {
+            "activate": "Kích hoạt",
+            "deactivate": "Hủy kích hoạt"
+        },
+        "messages": {
+            "create_success": "Tạo mới quận/huyện thành công",
+            "create_fail": "Tạo mới quận/huyện thất bại",
+            "update_success": "Cập nhật quận/huyện thành công",
+            "update_fail": "Cập nhật quận/huyện thất bại",
+            "active_success": "Kích hoạt quận/huyện thành công",
+            "active_fail": "Kích hoạt quận/huyện thất bại",
+            "deactivate_success": "Ngưng kích hoạt quận/huyện thành công",
+            "deactivate_fail": "Ngưng kích hoạt quận/huyện thất bại"
+        },
+        "modal": {
+            "active": {
+                "title": "Kích hoạt quận/huyện",
+                "content": "Bạn có chắc chắn muốn kích hoạt quận/huyện?"
+            },
+            "deactivate": {
+                "title": "Ngưng kích hoạt quận/huyện",
+                "content": "Bạn có chắc chắn muốn ngưng kích hoạt quận/huyện?"
+            }
+        }
+    },
+    "posm": {
+        "title": "Quà tặng kèm",
+        "title_create": "Thêm mới quà tặng kèm",
+        "title_edit": "Cập nhật quà tặng kèm",
+        "columns": {
+            "name": "Tên",
+            "code": "Mã",
+            "status": "Trạng thái",
+            "Bitrix_ID": "Bitrix ID",
+            "created_at": "Ngày tạo",
+            "updated_at": "Ngày cập nhật"
+        },
+        "column_values": {
+            "is_active": {
+                "true": "Kích hoạt",
+                "false": "Hủy kích hoạt"
+            }
+        },
+        "other_actions": {
+            "activate": "Kích hoạt",
+            "deactivate": "Hủy kích hoạt"
+        },
+        "messages": {
+            "create_success": "Tạo mới quà tặng kèm thành công",
+            "create_fail": "Tạo mới quà tặng kèm thất bại",
+            "update_success": "Cập nhật quà tặng kèm thành công",
+            "update_fail": "Cập nhật quà tặng kèm thất bại",
+            "active_success": "Kích hoạt quà tặng kèm thành công",
+            "active_fail": "Kích hoạt quà tặng kèm thất bại",
+            "deactivate_success": "Ngưng kích hoạt quà tặng kèm thành công",
+            "deactivate_fail": "Ngưng kích hoạt quà tặng kèm thất bại"
+        },
+        "modal": {
+            "active": {
+                "title": "Kích hoạt quà tặng kèm",
+                "content": "Bạn có chắc chắn muốn kích hoạt quà tặng kèm?"
+            },
+            "deactivate": {
+                "title": "Ngưng kích hoạt quà tặng kèm",
+                "content": "Bạn có chắc chắn muốn ngưng kích hoạt quà tặng kèm?"
+            }
+        }
+    },
+    "categories": {
+        "title": "Loại sản phẩm",
+        "title_create": "Thêm loại sản phẩm",
+        "title_edit": "Chỉnh sửa loại sản phẩm",
+        "columns": {
+            "name": "Tên",
+            "code": "Mã",
+            "status": "Trạng thái",
+            "bitrix_id": "Bitrix ID",
+            "bitrix_name": "Tên loại sản phẩm CRM3",
+            "group_product": "Nhóm sản phẩm",
+            "send_sms_product_name": "Tên sản phẩm SMS",
+            "code_license": "Mã license",
+            "id_license": "ID license",
+            "product": "Sản phẩm",
+            "type": "Loại",
+            "display_code_pdf": "Hiển thị mã trên PDF",
+            "created_at": "Ngày tạo",
+            "updated_at": "Ngày cập nhật"
+        },
+        "display_code_pdf_option": {
+            "show_pdf": "Hiển thị PDF",
+            "not_show_pdf": "Không hiển thị PDF"
+        },
+        "type": {
+            "product": "Sản phẩm",
+            "product_combo": "Sản phẩm combo"
+        },
+        "column_values": {
+            "is_active": {
+                "true": "Đang kích hoạt",
+                "false": "Đã ngưng kích hoạt"
+            }
+        },
+        "other_actions": {
+            "activate": "Kích hoạt",
+            "deactivate": "Ngưng kích hoạt"
+        },
+        "messages": {
+            "create_success": "Đã thêm loại sản phẩm thành công.",
+            "create_fail": "Không thể thêm loại sản phẩm. Vui lòng thử lại.",
+            "update_success": "Đã cập nhật loại sản phẩm thành công.",
+            "update_fail": "Cập nhật loại sản phẩm thất bại. Vui lòng thử lại.",
+            "active_success": "Kích hoạt loại sản phẩm thành công.",
+            "active_fail": "Không thể kích hoạt loại sản phẩm.",
+            "deactivate_success": "Đã ngưng kích hoạt loại sản phẩm.",
+            "deactivate_fail": "Ngưng kích hoạt loại sản phẩm thất bại."
+        },
+        "modal": {
+            "active": {
+                "title": "Xác nhận kích hoạt",
+                "content": "Bạn có chắc chắn muốn kích hoạt loại sản phẩm này?"
+            },
+            "deactivate": {
+                "title": "Xác nhận ngưng kích hoạt",
+                "content": "Bạn có chắc chắn muốn ngưng kích hoạt loại sản phẩm này?"
+            }
+        }
+    },
+    "campaigns": {
+        "title": "Chiến dịch",
+        "title_create": "Thêm mới chiến dịch",
+        "title_edit": "Cập nhật chiến dịch",
+        "columns": {
+            "name": "Tên chiến dịch",
+            "code": "Mã chiến dịch",
+            "product_type": "Loại sản phẩm",
+            "source_type": "Nguồn",
+            "type": "Loại",
+            "status": "Trạng thái",
+            "start_date": "Ngày bắt đầu",
+            "end_date": "Ngày kết thúc",
+            "created_at": "Ngày tạo",
+            "updated_at": "Ngày cập nhật"
+        },
+        "column_values": {
+            "is_active": {
+                "true": "Đang hoạt động",
+                "false": "Không hoạt động"
+            }
+        },
+        "type": {
+            "online": "Online",
+            "agencey": "Đại lý"
+        },
+        "other_actions": {
+            "activate": "Kích hoạt",
+            "deactivate": "Hủy kích hoạt"
+        },
+        "messages": {
+            "create_success": "Tạo mới chiến dịch thành công",
+            "create_fail": "Tạo mới chiến dịch thất bại",
+            "update_success": "Cập nhật chiến dịch thành công",
+            "update_fail": "Cập nhật chiến dịch thất bại",
+            "active_success": "Kích hoạt chiến dịch thành công",
+            "active_fail": "Kích hoạt chiến dịch thất bại",
+            "deactivate_success": "Ngưng kích hoạt chiến dịch thành công",
+            "deactivate_fail": "Ngưng kích hoạt chiến dịch thất bại"
+        },
+        "modal": {
+            "active": {
+                "title": "Kích hoạt chiến dịch",
+                "content": "Bạn có chắc chắn muốn kích hoạt chiến dịch này?"
+            },
+            "deactivate": {
+                "title": "Ngưng kích hoạt chiến dịch",
+                "content": "Bạn có chắc chắn muốn ngưng kích hoạt chiến dịch này?"
+            }
+        }
+    },
+    "module_group_permissions": {
+        "report": {
+            "title": "Báo cáo",
+            "groups": {
+                "dashboard": "Dashboard"
+            }
+        },
+        "orders": {
+            "title": "Đơn hàng",
+            "groups": {
+                "order": "Đơn hàng",
+                "delivery_note": "Phiếu giao hàng"
+            }
+        },
+        "system": {
+            "title": "Hệ thống",
+            "groups": {
+                "role": "Vai trò",
+                "permission": "Quyền",
+                "user": "Tài khoản",
+                "distribution_option": "Quy trình chia đơn",
+                "group": "Phòng ban"
+            }
+        },
+        "master_data": {
+            "title": "Dữ liệu chính",
+            "groups": {
+                "province": "Tỉnh/Thành phố ",
+                "district": "Quận/Huyện",
+                "reason_create_code": "Lý do tạo code CSKH",
+                "category": "Loại sản phẩm",
+                "package": "Gói học",
+                "posm": "Quà tặng kèm",
+                "campaign": "Chiến dịch",
+                "cost": "Chi phí",
+                "product-group": "Nhóm sản phẩm"
+            }
+        },
+        "ai": {
+            "title": "AI",
+            "groups": {
+                "analysis": "Phân tích dữ liệu"
+            }
+        }
+    },
+    "product-group": {
+        "title": "Nhóm sản phẩm",
+        "title_create": "Thêm mới nhóm sản phẩm",
+        "title_edit": "Cập nhật nhóm sản phẩm",
+        "columns": {
+            "name": "Tên",
+            "code": "Mã",
+            "status": "Trạng thái",
+            "bitrix_id": "Bitrix ID",
+            "created_at": "Ngày tạo",
+            "updated_at": "Ngày cập nhật"
+        },
+        "column_values": {
+            "is_active": {
+                "true": "Kích hoạt",
+                "false": "Ngưng kích hoạt"
+            }
+        },
+        "other_actions": {
+            "activate": "Kích hoạt",
+            "deactivate": "Hủy kích hoạt"
+        },
+        "messages": {
+            "create_success": "Tạo mới nhóm sản phẩm thành công",
+            "create_fail": "Tạo mới nhóm sản phẩm thất bại",
+            "update_success": "Cập nhật nhóm sản phẩm thành công",
+            "update_fail": "Cập nhật nhóm sản phẩm thất bại",
+            "active_success": "Kích hoạt nhóm sản phẩm thành công",
+            "active_fail": "Kích hoạt nhóm sản phẩm thất bại",
+            "deactivate_success": "Ngưng kích hoạt nhóm sản phẩm thành công",
+            "deactivate_fail": "Ngưng kích hoạt nhóm sản phẩm thất bại"
+        },
+        "modal": {
+            "active": {
+                "title": "Xác nhận kích hoạt",
+                "content": "Bạn có chắc chắn muốn kích hoạt nhóm sản phẩm này?"
+            },
+            "deactivate": {
+                "title": "Xác nhận ngưng kích hoạt",
+                "content": "Bạn có chắc chắn muốn ngưng kích hoạt nhóm sản phẩm này?"
+            }
+        }
+    },
+    "packages": {
+        "title": "Gói sản phẩm",
+        "title_create": "Thêm mới gói học",
+        "title_edit": "Cập nhật gói học",
+        "columns": {
+            "name": "Tên gói",
+            "type": "Loại sản phẩm",
+            "is_active": "Trạng thái",
+            "price": "Giá tiền",
+            "day": "Số ngày học",
+            "start_time": "Ngày bắt đầu",
+            "end_time": "Ngày kết thúc",
+            "created_at": "Ngày tạo",
+            "updated_at": "Ngày cập nhật"
+        },
+        "column_values": {
+            "is_active": {
+                "true": "Kích hoạt",
+                "false": "Ngưng kích hoạt"
+            }
+        },
+        "other_actions": {
+            "activate": "Kích hoạt",
+            "deactivate": "Hủy kích hoạt"
+        },
+        "messages": {
+            "create_success": "Tạo mới gói học thành công",
+            "create_fail": "Tạo mới gói học thất bại",
+            "update_success": "Cập nhật gói học thành công",
+            "update_fail": "Cập nhật gói học thất bại",
+            "active_success": "Kích hoạt gói học thành công",
+            "active_fail": "Kích hoạt gói học thất bại",
+            "deactivate_success": "Ngưng kích hoạt gói học thành công",
+            "deactivate_fail": "Ngưng kích hoạt gói học thất bại"
+        },
+        "modal": {
+            "active": {
+                "title": "Xác nhận kích hoạt",
+                "content": "Bạn có chắc chắn muốn kích hoạt gói học này?"
+            },
+            "deactivate": {
+                "title": "Xác nhận ngưng kích hoạt",
+                "content": "Bạn có chắc chắn muốn ngưng kích hoạt gói học này?"
+            }
+        }
+    },
+    "group": {
+        "title": "Phòng ban",
+        "title_create": "Thêm mới phòng ban",
+        "title_edit": "Cập nhật phòng ban",
+        "columns": {
+            "name": "Tên phòng",
+            "status": "Trạng thái",
+            "created_by": "Người tạo",
+            "updated_by": "Người cập nhật",
+            "created_at": "Ngày tạo",
+            "updated_at": "Ngày cập nhật",
+            "employee_ids": "Nhân sự",
+            "parent_id": "Phòng cha",
+            "bitrix_department_id": "Bitrix ID",
+            "business_unit_type": "BU"
+        },
+        "column_values": {
+            "is_active": {
+                "true": "Kích hoạt",
+                "false": "Ngưng kích hoạt"
+            }
+        },
+        "messages": {
+            "create_success": "Tạo mới phòng ban thành công",
+            "create_fail": "Tạo mới phòng ban thất bại",
+            "update_success": "Cập nhật phòng ban thành công",
+            "update_fail": "Cập nhật phòng ban thất bại",
+            "active_success": "Kích hoạt phòng ban thành công",
+            "active_fail": "Kích hoạt phòng ban thất bại",
+            "deactivate_success": "Ngưng kích hoạt phòng ban thành công",
+            "deactivate_fail": "Ngưng kích hoạt phòng ban thất bại"
+        }
+    },
+    "ai": {
+        "analysis": {
+            "task": {
+                "title": "Phân tích dữ liệu",
+                "columns": {
+                    "name": "Tên tác vụ",
+                    "problem_id": "Bài toán",
+                    "created_by": "Người tạo",
+                    "created_at": "Ngày tạo",
+                    "results": "Số lượng xử lý",
+                    "status": "Trạng thái"
+                },
+                "column_values": {
+                    "status": {
+                        "processing": "Đang xử lý",
+                        "done": "Hoàn thành"
+                    }
+                },
+                "action_on_row": {
+                },
+                "messages": {
+                    "export": {
+                        "success": "Xuất file thành công, vui lòng đợi",
+                        "fail": "Xuất file thất bại"
+                    }
+                },
+                "modals": {
+                    "import": {
+                        "title": "Tải lên tệp cần phân tích",
+                        "input": {
+                            "file": "Đường dẫn file",
+                            "template": "Tải mẫu ở đây",
+                            "task": "Tên tác vụ",
+                            "problem": "Chọn bài toán"
+                        },
+                        "messages": {
+                            "success": "Tải lên tệp thành công",
+                            "fail": "Tải lên tệp thất bại"
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
